@@ -1,12 +1,13 @@
 ﻿
 namespace Customs.Entities;
 
-public abstract class Product
+public class Product
 {
     public string Name { get; set; } = string.Empty;
     public decimal Price { get; set; }
 
 
+    public Product() { }
     public Product(string name, decimal price)
     {
         Name = name;
@@ -19,3 +20,4 @@ public abstract class Product
         Console.WriteLine($"{Name}, ${Price}");
     }
 }
+
